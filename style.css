@@ -1,0 +1,17 @@
+.add-singer {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    padding: 10px;
+    gap: 5px;
+}
+.add-singer input, .add-singer select, button{
+    width: 200px;
+}
+
+thead tr{
+    background-color: grey;
+}
+.form2{
+    margin-bottom: 10px;
+}

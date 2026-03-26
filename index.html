@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Quản lý Ca sĩ nổi tiếng</h1>
+    <form class="add-singer">
+        <h2>Thêm ca sĩ mới</h2>
+        <label>Tên ca sĩ </label>
+        <input id="name-of-singer" type="text">
+        <label>Ngày sinh </label>
+        <input id="date-of-birth" type="date">
+        <label>Quốc tịch </label>
+        <select id="nationality">
+            <option value="">--Chọn quốc tịch--</option>
+            <option value="Việt Nam">Việt Nam</option>
+            <option value="Hàn Quốc">Hàn Quốc</option>
+            <option value="Mỹ">Mỹ</option>
+            <option value="Nhật Bản">Nhật Bản</option>
+            <option value="Trung Quốc">Trung Quốc</option>
+            <option value="Thái Lan">Thái Lan</option>
+            <option value="Khác">Khác</option>
+        </select>
+        <label >Số lượt theo dõi (Follower)</label>
+        <input id="number-of-follower" type="number">
+        <label>Thể loại âm nhạc chính</label>
+        <select id="type-of-music">
+            <option value="">--Chọn thể loại--</option>
+            <option value="Pop">Pop</option>
+            <option value="Ballad">Ballad</option>
+            <option value="Rap/Hip-hop"> Rap/Hip-hop</option>
+            <option value="EDM">EDM</option>
+            <option value="Rock">Rock</option>
+            <option value="V-Pop">V-Pop</option>
+            <option value="K-Pop">K-Pop</option>
+            <option value="J-Pop">J-Pop</option>
+            <option value="Khác">Khác</option>
+        </select>
+        <button id="btn-add" type="submit">Thêm ca sĩ</button>
+        <button id="btn-update" hidden type="submit">Cập nhật ca sĩ</button>
+        <button id="btn-cancel" hidden type="submit">Hủy</button>
+    </form>
+
+    <form id="form2">
+        <input type="text" placeholder="Nhập tên ca sĩ cần tìm" id="search-input">
+        <button id="search-btn">Tìm ca sĩ</button>
+        <button id="search-cancel">Xóa</button>
+        <select id="sort-method">
+            <option value="Mặc định">Mặc định</option>
+            <option value="Tên A → Z">Tên A → Z</option>
+            <option value="Tên Z → A">Tên Z → A</option>
+            <option value="Follower tăng dần">Follower tăng dần</option>
+            <option value="Follower giảm dần">Follower giảm dần</option>
+            <option value="Theo quốc tịch A → Z">Theo quốc tịch A → Z</option>
+        </select>
+    </form>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>TÊN CA SĨ</th>
+                <th>NGÀY SINH</th>
+                <th>QUỐC TỊCH</th>
+                <th>FOLLOWER</th>
+                <th>THỂ LOẠI</th>
+                <th>HÀNH ĐỘNG</th>
+            </tr>
+        </thead>
+        <tbody id="listSinger">
+            <tr id="empty">
+                <td style="text-align: center;" colspan="7">danh sánh trống</td>
+            </tr>
+        </tbody>
+    </table>
+    <script src="./script.js"></script>
+</body>
+</html>
